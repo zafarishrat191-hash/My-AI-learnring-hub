@@ -1,0 +1,142 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My AI Learning Hub</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="navbar">
+    <div class="logo">My AI <span>Learning Hub</span></div>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#subjects">Subjects</a>
+        <a href="#features">Features</a>
+        <a href="#tutor">AI Tutor</a>
+    </nav>
+</header>
+
+<section class="hero" id="home">
+    <div class="hero-content">
+        <p class="tag">YOUR SMART LEARNING PARTNER</p>
+        <h1>Learn Smarter.<br>
+            Understand <span>Better.</span>
+        </h1>
+        <p>
+            Explore Mathematics, Physics, Chemistry and English
+            with simple explanations and practical examples.
+        </p>
+
+        <a href="#subjects" class="btn">Explore Subjects</a>
+        <a href="#tutor" class="btn secondary">Meet AI Tutor</a>
+    </div>
+
+    <div class="hero-card">
+        <div class="orbit">✦</div>
+        <div class="book-icon">📚</div>
+        <h2>Knowledge Hub</h2>
+        <p>Learn • Practice • Grow</p>
+    </div>
+</section>
+
+<section class="subjects" id="subjects">
+    <p class="tag">EXPLORE YOUR KNOWLEDGE</p>
+    <h2>Choose Your Subject</h2>
+    <p class="section-text">
+        Learn concepts step by step with real-life examples.
+    </p>
+
+    <div class="subject-grid">
+        <div class="subject-card">
+            <div class="subject-icon">📐</div>
+            <h3>Mathematics</h3>
+            <p>Algebra, Trigonometry and problem solving.</p>
+            <button onclick="selectSubject('Mathematics')">
+                Explore Subject →
+            </button>
+        </div>
+
+        <div class="subject-card">
+            <div class="subject-icon">⚛️</div>
+            <h3>Physics</h3>
+            <p>Motion, Force, Energy and scientific laws.</p>
+            <button onclick="selectSubject('Physics')">
+                Explore Subject →
+            </button>
+        </div>
+
+        <div class="subject-card">
+            <div class="subject-icon">🧪</div>
+            <h3>Chemistry</h3>
+            <p>Atoms, Molecules and Chemical Reactions.</p>
+            <button onclick="selectSubject('Chemistry')">
+                Explore Subject →
+            </button>
+        </div>
+
+        <div class="subject-card">
+            <div class="subject-icon">📖</div>
+            <h3>English</h3>
+            <p>Grammar, Vocabulary, Tenses and Writing.</p>
+            <button onclick="selectSubject('English')">
+                Explore Subject →
+            </button>
+        </div>
+    </div>
+</section>
+
+<section class="features" id="features">
+    <p class="tag">LEARN IN A BETTER WAY</p>
+    <h2>Learning Features</h2>
+
+    <div class="feature-grid">
+        <div class="feature-card">
+            <span>🤖</span>
+            <h3>AI Tutor</h3>
+            <p>Ask questions and understand difficult concepts.</p>
+        </div>
+
+        <div class="feature-card">
+            <span>📝</span>
+            <h3>Practice Questions</h3>
+            <p>Improve your understanding through practice.</p>
+        </div>
+
+        <div class="feature-card">
+            <span>🧮</span>
+            <h3>Scientific Calculator</h3>
+            <p>Perform mathematical calculations.</p>
+        </div>
+
+        <div class="feature-card">
+            <span>🌐</span>
+            <h3>Visual Learning</h3>
+            <p>Explore concepts through diagrams and illustrations.</p>
+        </div>
+    </div>
+</section>
+
+<section class="tutor" id="tutor">
+    <p class="tag">YOUR AI LEARNING ASSISTANT</p>
+    <h2>Meet Your AI Tutor</h2>
+    <p>
+        Ask questions about Mathematics, Physics, Chemistry and English.
+    </p>
+    <button class="btn" onclick="openTutor()">
+        Open AI Tutor →
+    </button>
+</section>
+
+<footer>
+    <h3>My AI Learning Hub</h3>
+    <p>Learn with curiosity. Grow with knowledge.</p>
+    <p>© 2026 My AI Learning Hub</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
